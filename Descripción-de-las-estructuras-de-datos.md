@@ -1,3 +1,3 @@
 SimpleList:
 
-Una lista enlazada simple encargada de alojar los espacios de memoria utilizados para que a la hora de que no estén siendo utilizados se puedan liberar.
+Una lista enlazada simple encargada de almacenar los tipos de datos, los nombres de las variables y el tamaño que se deberá reservar en la memoria del server, estas listas simples son enviadas en formato JSON al servidor.
