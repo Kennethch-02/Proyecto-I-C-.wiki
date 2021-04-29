@@ -1,1 +1,1 @@
-a
+![](https://github.com/Kennethch-02/Proyecto-I-C-/blob/main/Diagrama%20en%20blanco%20(1).png)
