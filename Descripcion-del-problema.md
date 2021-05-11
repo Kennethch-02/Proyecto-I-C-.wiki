@@ -1,5 +1,3 @@
-## C!
-
 ### En este proyecto se diseñará un IDE que utilice el pseudo código C!. 
 C! tiene una sintaxis derivada del lenguaje C y permite realizar muchas funciones similares.
 
