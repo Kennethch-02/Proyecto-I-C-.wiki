@@ -1,4 +1,5 @@
-## Estas son unas de las estructuras de datos utilizadas en el proyecto que nos ayudan a la comunicacion y manejo de variables internas del programa.
+### Estas son unas de las estructuras de datos utilizadas en el proyecto que nos ayudan a la comunicacion y manejo de variables internas del programa.
+##
 
 ### QTextStream
 
