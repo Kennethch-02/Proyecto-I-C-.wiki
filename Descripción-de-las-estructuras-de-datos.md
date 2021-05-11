@@ -1,11 +1,11 @@
-## QTextStream
+### QTextStream
 
 Esta estructura se usa para la comunicacion por sockets entre la app CLiente y Servidor.
 
-## QStringList
+### QStringList
 
 Esta estructura es utilizada para el manejo del texto dentro del IDE de C!.
 
-## QJsonArray
+### QJsonArray
 
 Esta estructura nos ayuda a crear los objetos en formato Json para comunicar las aplicaciones de Servidor y Cliente de una manera mas sencilla.
