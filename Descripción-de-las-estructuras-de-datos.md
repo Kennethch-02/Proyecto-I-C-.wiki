@@ -1,3 +1,5 @@
+## Estas son unas de las estructuras de datos utilizadas en el proyecto que nos ayudan a la comunicacion y manejo de variables internas del programa.
+
 ### QTextStream
 
 Esta estructura se usa para la comunicacion por sockets entre la app CLiente y Servidor.
