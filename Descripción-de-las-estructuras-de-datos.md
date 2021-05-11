@@ -1,3 +1,11 @@
-SimpleList:
+## QTextStream
 
-Una lista enlazada simple encargada de almacenar los tipos de datos, los nombres de las variables y el tamaño que se deberá reservar en la memoria del server, estas listas simples son enviadas en formato JSON al servidor.
+Esta estructura se usa para la comunicacion por sockets entre la app CLiente y Servidor.
+
+## QStringList
+
+Esta estructura es utilizada para el manejo del texto dentro del IDE de C!.
+
+## QJsonArray
+
+Esta estructura nos ayuda a crear los objetos en formato Json para comunicar las aplicaciones de Servidor y Cliente de una manera mas sencilla.
