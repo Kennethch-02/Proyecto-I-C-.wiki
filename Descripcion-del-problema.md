@@ -5,4 +5,4 @@ El IDE interpreta y ejecuta el código C! cuando se presiona el botón Run. La e
 
 En este IDE hay una sección en donde se ve en tiempo real, el estado del RAM conforme cada línea de C! se ejecuta. Esta vista consulta constantemente al servidor de RAM para obtener el estado de la memoria y lo pinta en pantalla.
 
-Este IDE se conecta con un servidor que sera el encargado de comprender toda la logica manejada en el programa, a la vez que administra toda la memoria utilizada por el programa. ###
+Este IDE se conecta con un servidor que será el encargado de comprender toda la lógica manejada en el programa, a la vez que administra toda la memoria utilizada por el programa.
