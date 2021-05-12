@@ -3,7 +3,7 @@
 Este método es el encargado de interpretar el código escrito en el IDE de C!. Este va avanzando línea por línea analizando los datos escritos y comprobando el tipo de variables que se crean para luego ser agregadas a un QString para enviarlo al server por medio de un Socket.
 Un ejemplo en código de cómo interpretea el código escrito en el IDE:
 
-` void MainWindow::Interpreter(){
+`` void MainWindow::Interpreter(){
     Line+=1;
     ui->APLICATION_LOG->setText("Interpretando el codigo");
     if (Line == List_size){
@@ -26,14 +26,14 @@ Un ejemplo en código de cómo interpretea el código escrito en el IDE:
     if (txt_interpreter.split(" ")[0] == "long"){
         //qlonglong
 
-    }`
+    }``
 
 # TextChanged
 
 Este método nos permite analizar el código escrito en el IDE C! en tiempo real para detectar errores de escritura en cada línea, detectando cuando falta un elemento o cuando una variable es declarada incorrectamente.
 Un ejemplo en código de cómo analiza en tiempo real el código escrito en el IDE:
 
-`void MainWindow::on_TEXT_CODE_textChanged()
+`` void MainWindow::on_TEXT_CODE_textChanged()
 {
     //Numera el num line
     QStringList a = ui->TEXT_CODE->toPlainText().split("\n");
@@ -130,4 +130,5 @@ Un ejemplo en código de cómo analiza en tiempo real el código escrito en el I
         ui->BTN_RUN->setDisabled(false);
     }
     Errors.clear();
-} `
+}``
+
